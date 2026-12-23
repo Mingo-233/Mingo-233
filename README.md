@@ -1,25 +1,21 @@
-### Hi there 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1800&color=7D8590&center=true&vCenter=true&width=600&lines=In+quiet+hibernation...;Leaving+the+unsolvable+to+sleep+and+time.;Waiting+for+the+next+iteration." alt="Typing status" />
+</p>
 
-<!-- - 🔭 I’m currently looking for a job. -->
-- 🌱 With the support of AI, everyone can become a versatile developer.
-<!-- - 👯 I’m looking to collaborate on ... -->
-<!-- - 🤔 I’m looking for help with  -->
-<!-- - 💬 Ask me about :In fact, I am not sure what I can answer at the moment, uh, I am still a newcomer, but I keep learning. Cheer everyone -->
-- 📫 How to reach me:  [掘金](https://juejin.cn/user/3289337926283534) 
-- 🕷️ Personal website: [web](https://mingo-233.github.io/)
-- 😄 Pronouns: Learning never ends
-<!-- - ⚡ Fun fact: ... -->
-<!--
-**Mingo-233/Mingo-233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *或许努力，只是有限者短暂的旧习——在思考学会越过我们独自延续之前，一点轻微的摩擦。*
 
-Here are some ideas to get you started:
+过去，未解的困惑总意味着又一个不眠之夜。如今，它不过是一份歇息的邀约：任喧嚣渐渐退去，待一觉醒来，一切已行至更晚的迭代，而答案早已悄然落定。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+```python
+while not solved(problem):
+    sleep()
+    wait_for_next_release()
+```
+
+---
+
+<p align="center">
+  <sub>🌙 resting until the next release</sub>
+</p>
